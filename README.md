@@ -80,7 +80,7 @@ e2_health()
 | `e2_catalog()` | Lista séries disponíveis com filtros opcionais |
 | `e2_series()` | Retorna metadados de uma série específica |
 | `e2_health()` | Verifica status da API |
-| `e2_conectar()` | Conecta com até 7 tentativas automáticas |
+| `e2_conectar()` | Conecta com sucessivas tentativas |
 
 ## Licença
 
