@@ -1,6 +1,6 @@
 # e2data
 
-Cliente R para a **API E2+ Macro Data** — acesso a séries econômicas brasileiras com suporte a histórico e projeções por cenário.
+Cliente R para a **API E2+ Macro Data** — acesso a séries econômicas com histórico e projeções por cenário.
 
 ## Instalação
 
