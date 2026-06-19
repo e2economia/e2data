@@ -1,0 +1,18 @@
+Package: e2data
+Title: Cliente R para a API E2+ Macro Data
+Version: 0.1.0
+Authors@R: person("E2+ Economia", email = "dev@e2economia.com.br", role = c("aut", "cre"))
+Description: Acesso programático à API E2+ Macro Data para consulta de séries
+    econômicas brasileiras, incluindo histórico e projeções por cenário
+    (base, otimista e pessimista) nas frequências mensal, trimestral e anual.
+    Gerencia autenticação OAuth 2.0 com cache de token automático.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 7.3.3
+Imports:
+    httr2,
+    tidyr,
+    dplyr
+URL: https://github.com/e2economia/e2macroapi
+BugReports: https://github.com/e2economia/e2macroapi/issues
